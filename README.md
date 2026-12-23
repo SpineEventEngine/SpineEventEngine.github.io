@@ -105,6 +105,9 @@ are used to embed the content.
    hugo mod get -u ./...
    ```
 
+   If this updates `site-commons`, also get its npm packages as described
+   in [Common theme](#common-theme).
+
 3. Commit and push changes from `go.mod` and `go.sum` files.
    In the `go.sum` file, keep only the two required entries for each theme to avoid file clutter.
 
@@ -126,7 +129,18 @@ as anchor icons, snackbars, etc.
    hugo mod get -u github.com/SpineEventEngine/site-commons
    ```
 
-3. Commit and push changes from `go.mod` and `go.sum` files.
+3. Get the npm packages that the theme declares:
+
+   ```shell
+   hugo mod npm pack
+   npm install
+   ```
+
+   They are written to `packages/hugoautogen`. Do not list them in `package.json`:
+   its own entries take precedence over the versions from the theme.
+
+4. Commit and push changes from `go.mod`, `go.sum`, `package.json`, `package-lock.json`,
+   and `packages/hugoautogen`.
    In the `go.sum` file, keep only the two required entries for each theme to avoid file clutter.
 
 # Authoring

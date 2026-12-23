@@ -45,7 +45,7 @@ disableKinds = ['taxonomy', 'term']
     osEnv = ['(?i)^(PATH|PATHEXT|APPDATA|TMP|TEMP|TERM|HOME)$']
   # Hugo 0.161.0+ runs PostCSS under Node's --permission sandbox, which blocks
   # browserslist from walking up the tree to find a config. Disable it so the
-  # PostCSS pipeline (autoprefixer, purgecss) keeps working on CI.
+  # PostCSS pipeline (autoprefixer) keeps working on CI.
   [security.node.permissions]
     disable = true
 
