@@ -1,0 +1,12 @@
+{
+  "sum": "a582318d88de8067",
+  "dependencySources": {
+    "dependencies": {},
+    "devDependencies": {
+      "autoprefixer": "github.com/SpineEventEngine/site-commons",
+      "postcss": "github.com/SpineEventEngine/site-commons",
+      "postcss-cli": "github.com/SpineEventEngine/site-commons",
+      "postcss-discard-comments": "github.com/SpineEventEngine/site-commons"
+    }
+  }
+}
