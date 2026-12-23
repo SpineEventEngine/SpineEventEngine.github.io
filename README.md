@@ -19,7 +19,7 @@ as a Hugo Module. This repository does not invoke `embed-code` itself.
 
 1. JDK 17+.
 2. [Go][go] `1.27.3` or newer (matches `site/go.mod`).
-3. [Node.js][nodejs] `18+`.
+3. [Node.js][nodejs] `22.22.3+`, `24.15.0+`, or `26` and newer.
 4. [Hugo Extended][hugo-quick-start] in version `v0.169.0` or higher.
 5. [Dart Sass][dart-sass] in version `1.99.0` or higher. On macOS, install it with Homebrew:
 
